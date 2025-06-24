@@ -1,0 +1,12 @@
+[build]
+  # if your code lives in the "project" subfolder:
+  base    = "project"
+  # how to build
+  command = "npm run build"
+  # where the production-ready files live
+  publish = "dist"
+
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
